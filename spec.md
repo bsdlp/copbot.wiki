@@ -4,6 +4,16 @@
 
 Reminds me when to cop, with links.
 
+## Commands
+
+### remind
+
+```
+remind <timestamp> <url> <description>
+```
+
+Timestamp is RFC3339. Description is optional.
+
 ## Infrastructure
 
 ![infrastructure](https://www.lucidchart.com/publicSegments/view/27f35eea-cbb6-47cc-aaa4-99a953572ec2/image.png)
